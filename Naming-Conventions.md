@@ -1,12 +1,16 @@
 # Collections
 
 * Collections are plural, like `Items`, `Products`, `Stories`
+* Collections get a `.mutate` namespace like `Stories.mutate`, server side (see the [mutator pattern](https://dweldon.silvrback.com/methods)), these check and call through the collection methods
+  - `Stories.mutate.insert()`
+  - `Stories.mutate.update()`
+  - `Stories.mutate.remove()`
 
 # Methods
 
-See the mutator pattern [here](https://dweldon.silvrback.com/methods)
-
-* `story.mutate.`
+* `story.insert`
+* `story.update`
+* `story.remove`
 
 # Routes & Components
 
@@ -46,3 +50,14 @@ We try to follow the route names where possible
     - `FooItem` - a single card `foo`
 * `FooSingle` - the `/foos/:_id` URL
   - `FooView` - a single `foo`
+
+# Publications
+
+Publications are **always** plural, even when publishing only 1 result.
+
+* `stories` - the default stories publication
+* `stories.byId` - publish a single story by ID
+* `stories.byIds` - publish multiple stories by IDs, an array
+* `stories.byAuthorId` - publish stories by `authorId`
+* `stories.mine` - publish stories that are "mine"
+* `stories.foo` - any other custom story publication
