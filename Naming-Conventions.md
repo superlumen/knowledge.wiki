@@ -5,11 +5,15 @@
   - `Stories.mutate.insert()`
   - `Stories.mutate.update()`
   - `Stories.mutate.remove()`
+* Collections always `deny()` all, no client side access ever
 
 # Methods
 
+Custom methods to insert / update / remove / etc.
+
 * `story.insert`
 * `story.update`
+* `story.update.title` - A custom method to update some subset of the whole story
 * `story.remove`
 
 # Routes & Components
